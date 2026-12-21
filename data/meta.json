@@ -1,6 +1,7 @@
 {
   "_exclude": [
-    "kehuiai-transfer"
+    "kehuiai-transfer",
+    "bullobis-hub"
   ],
   "lunar-outpost": {
     "note": "地形不是随机生成的：每个着陆点的 .dem 文件，就是该区域从 NASA LRO LOLA / SELENE 的 SLDEM2015 里截出来的实测高程，30 km 范围、约 59 m 一格。天空按设备当前时间算，J2000 轨道根数解开普勒方程，再换算到月面地平坐标，太阳、地球和八大行星会跟着日期走。有纯静态 Web 版，也有资源全部离线内嵌的 Android WebView 版。",

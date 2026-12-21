@@ -5,7 +5,7 @@
 - 线上地址：<https://hub.kevrai.dpdns.org/>（备用：<https://bullobis-hub.pages.dev/>）
 - Cloudflare Pages 项目名：`bullobis-hub`
 - 仓库：<https://github.com/Bullobis/bullobis-hub>
-- 当前收录 7 个公开仓库；草稿、私用中转的仓库不上这一页（`data/meta.json` 的 `_exclude`）。私有仓库和 fork 永远不显示。
+- 当前收录 7 个公开仓库；草稿、私用中转的仓库以及本站自己的源码仓库 `bullobis-hub` 不上这一页（`data/meta.json` 的 `_exclude`）。私有仓库和 fork 永远不显示。
 
 ## 页面怎么工作
 
@@ -14,7 +14,7 @@
   1. 打开页面时请求站点的 `/api/repos` —— `dist/_worker.js` 是 Cloudflare Pages Function（Advanced Mode），在边缘节点代取 `api.github.com/users/Bullobis/repos`，用 Cache API 缓存 10 分钟，过滤掉私有仓库和 fork 后只返回精简字段。所有访客共用同一份缓存，不受每个访客 IP 60 次/小时的限制。可选环境变量 `GH_TOKEN`：在 Pages 项目里配了就用它调 GitHub（5000 次/小时）；不配也能跑。
   2. `/api/repos` 不通（比如本地直接开文件）时，退回浏览器直接问 GitHub。
   3. 都失败就显示页面里内嵌的快照（`data/repos.json`，由 `scripts/sync.py` 写入 `repo-data` 数据块）。
-- 排除名单：`data/meta.json` 顶层的 `_exclude`（仓库名数组）。`sync.py` 在生成快照时过滤；页面里不写名字，只写仓库名的 32 位 FNV-1a 哈希（`repo-exclude` 数据块），页面和 Worker 返回的数据都会按哈希再过一遍。所以草稿仓库在快照、实时接口两条路里都不会出现。
+- 排除名单：`data/meta.json` 顶层的 `_exclude`（仓库名数组，当前是 `kehuiai-transfer` 和 `bullobis-hub`）。`sync.py` 在生成快照时过滤；页面里不写名字，只写仓库名的 32 位 FNV-1a 哈希（`repo-exclude` 数据块），页面和 Worker 返回的数据都会按哈希再过一遍。所以草稿仓库在快照、实时接口两条路里都不会出现。
 - 版式：深色底 `#0B0C0E` + 奶白字 + 一个荧光黄绿强调色 `#D8FF4F`（数字图里表示“低于基线”的柱子用 `#FF7A59`）。首屏是 Anton 巨字 BULLOBIS 加一条真实截图带；下面是一条仓库名跑马灯字条；再往下是仓库列表——每行一个整行按钮，巨大的 Anton 仓库名，桌面端悬停跟随光标出预览卡，点击在行内展开笔记、链接、事实表和真实截图。Esc 收起所有面板，`#仓库名` 可直接打开对应仓库。
 - 每个仓库的素材全部是各仓库 README 里的真实截图，或仓库自己官网的实拍；`hybrid-engine` 没有 README 截图，展开后是按仓库 `phase_results.json`（`mtp_fixed_w` 字段）画的内联 SVG 柱状图。
 - 字体是本地子集（`dist/assets/fonts/*.woff2`，只带页面用到的字），不依赖任何外部字体服务。

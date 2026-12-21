@@ -112,7 +112,7 @@ def main() -> int:
     meta = json.loads(META.read_text(encoding="utf-8"))
     repos = simplify(raw, meta)
     OUT.write_text(json.dumps(repos, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    today = dt.date.today().isoformat()
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date().isoformat()  # 北京时间
     (ROOT / "data" / "synced.txt").write_text(today + "\n", encoding="utf-8")
 
     if HTML.exists():
