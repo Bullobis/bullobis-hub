@@ -1,27 +1,5 @@
 [
   {
-    "name": "bullobis-hub",
-    "desc": "Bullobis 的公开仓库索引站：hub.kevrai.dpdns.org（Cloudflare Pages + Pages Function 代取 GitHub 数据）",
-    "note": "",
-    "lang": "Python",
-    "stars": 0,
-    "forks": 0,
-    "issues": 0,
-    "sizeKb": 0,
-    "created": "2026-12-21",
-    "pushed": "2026-12-21",
-    "pushedAt": "2026-12-21T22:47:55Z",
-    "license": "",
-    "licenseText": "未声明",
-    "topics": [],
-    "links": [
-      {
-        "label": "在 GitHub 打开",
-        "href": "https://github.com/Bullobis/bullobis-hub"
-      }
-    ]
-  },
-  {
     "name": "deepseek-local",
     "desc": "DeepSeek(local)：单文件网页复刻 + Android 本地大模型推理 APK（llama-server / GGUF / aishell3 离线 TTS / 知识库）",
     "note": "前端就是一个约 900 KB 的 index.html，没有用任何框架；APK 里带着交叉编译的 arm64 llama-server，GGUF 模型在手机上离线推理，对话不出手机。离线中文语音用 sherpa-onnx + aishell3 VITS，174 个音色。README 写明了：这是非官方个人学习作品，和 DeepSeek 官方无关。当前 APK 是 DeepSeek-local-3.27.apk（arm64-v8a，Android 9+，约 58 MB）。",
