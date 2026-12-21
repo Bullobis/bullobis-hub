@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bullobis — 仓库索引</title>
+<meta name="description" content="Bullobis 在 GitHub 上的公开仓库：月面前哨、流浪地球：火种、果蝇的一生、DeepSeek(local)、把屏幕当芯片、Kevrai Omni、hybrid-engine。真实的游戏画面、实验图表和实测数字都在这一页。">
+<meta name="author" content="Bullobis">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="canonical" href="https://hub.kevrai.dpdns.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bullobis">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="Bullobis — 仓库索引">
+<meta property="og:description" content="月面前哨、流浪地球：火种、果蝇的一生、DeepSeek(local)、把屏幕当芯片、Kevrai Omni、hybrid-engine。真实截图和实测数字都在这一页。">
+<meta property="og:url" content="https://hub.kevrai.dpdns.org/">
+<meta property="og:image" content="https://hub.kevrai.dpdns.org/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="黑底上的巨字 BULLOBIS，下方是一条真实项目截图">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bullobis — 仓库索引">
+<meta name="twitter:description" content="Bullobis 在 GitHub 上的公开仓库，真实截图和实测数字都在这一页。">
+<meta name="twitter:image" content="https://hub.kevrai.dpdns.org/assets/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0C0E'/%3E%3Crect x='12' y='12' width='40' height='40' rx='6' fill='%23D8FF4F'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/noto-sans-sc.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://github.com/Bullobis",
+      "name": "Bullobis",
+      "url": "https://github.com/Bullobis",
+      "sameAs": ["https://github.com/Bullobis"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "Bullobis — 仓库索引",
+      "url": "https://hub.kevrai.dpdns.org/",
+      "inLanguage": "zh-CN",
+      "author": { "@id": "https://github.com/Bullobis" }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Bullobis 的公开仓库",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "hybrid-engine", "url": "https://github.com/Bullobis/hybrid-engine" },
+        { "@type": "ListItem", "position": 2, "name": "wandering-earth-fire", "url": "https://github.com/Bullobis/wandering-earth-fire" },
+        { "@type": "ListItem", "position": 3, "name": "lunar-outpost", "url": "https://github.com/Bullobis/lunar-outpost" },
+        { "@type": "ListItem", "position": 4, "name": "drosophila-brain-life", "url": "https://github.com/Bullobis/drosophila-brain-life" },
+        { "@type": "ListItem", "position": 5, "name": "deepseek-local", "url": "https://github.com/Bullobis/deepseek-local" },
+        { "@type": "ListItem", "position": 6, "name": "screen-as-chip", "url": "https://github.com/Bullobis/screen-as-chip" },
+        { "@type": "ListItem", "position": 7, "name": "kevrai-omni", "url": "https://github.com/Bullobis/kevrai-omni" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+/* ===== 字体（本地子集，只带页面用到的字） ===== */
+@font-face{font-family:'Anton';src:url(assets/fonts/anton.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Space Grotesk';src:url(assets/fonts/space-grotesk.woff2) format('woff2');font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:'JetBrains Mono';src:url(assets/fonts/jetbrains-mono.woff2) format('woff2');font-weight:100 800;font-style:normal;font-display:swap}
+@font-face{font-family:'Noto Sans SC';src:url(assets/fonts/noto-sans-sc.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+
+/* ===== 变量 ===== */
+:root{
+  --bg:#0B0C0E;
+  --bg-2:#121417;
+  --bg-3:#17191D;
+  --ink:#F2EFE7;
+  --ink-2:#B9B6AD;
+  --muted:#8B8E93;
+  --line:rgba(242,239,231,.16);
+  --line-strong:rgba(242,239,231,.36);
+  --lime:#D8FF4F;
+  --lime-ink:#0B0C0E;
+  --hot:#FF7A59;
+  --r-media:14px;
+  --r-pill:999px;
+  --display:'Anton','Arial Narrow',Impact,sans-serif;
+  --sans:'Space Grotesk','Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;
+  --pad:clamp(18px,4.2vw,56px);
+  --max:1400px;
+  --ease:cubic-bezier(.16,.84,.24,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--bg)}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+::selection{background:var(--lime);color:var(--lime-ink)}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+img{max-width:100%}
+:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== 顶栏 ===== */
+.bar{position:fixed;left:0;right:0;top:0;z-index:50;transition:background-color .3s ease,border-color .3s ease,backdrop-filter .3s ease;border-bottom:1px solid transparent}
+.bar.scrolled{background:rgba(11,12,14,.78);-webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3);border-bottom-color:var(--line)}
+.bar-in{max-width:var(--max);margin:0 auto;padding:0 var(--pad);height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.bar-brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-size:23px;letter-spacing:.05em;color:var(--ink);text-decoration:none;line-height:1}
+.bar-brand i{display:block;width:9px;height:9px;background:var(--lime);flex:none}
+.bar-mid{margin:0;font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+.bar-link{font-family:var(--mono);font-size:12.5px;color:var(--ink);text-decoration:none;padding:7px 15px;border:1px solid var(--line-strong);border-radius:var(--r-pill);transition:background-color .18s,color .18s,border-color .18s;white-space:nowrap}
+.bar-link:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:860px){.bar-mid{display:none}}
+
+/* ===== 首屏 ===== */
+.hero{display:flex;flex-direction:column;min-height:100svh;padding-top:clamp(112px,15vh,168px);overflow:hidden}
+.hero-copy{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.hero-lead{margin:0 0 clamp(26px,5.2vh,58px);max-width:36em;font-size:clamp(15px,1.32vw,18.5px);line-height:1.88;color:var(--ink-2)}
+.hero-lead b{color:var(--ink);font-weight:500}
+.hero-title{
+  display:block;margin:0;width:100%;
+  font-family:var(--display);font-weight:400;
+  font-size:min(22.9vw,328px);line-height:.8;letter-spacing:.006em;
+  color:var(--ink);white-space:nowrap;text-transform:uppercase;
+}
+.hero-foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:22px 40px;margin-top:clamp(24px,3.6vh,38px);margin-bottom:clamp(34px,6.4vh,76px)}
+.cta{
+  display:inline-flex;align-items:center;gap:9px;text-decoration:none;
+  background:var(--lime);color:var(--lime-ink);font-weight:700;font-size:15px;letter-spacing:.01em;
+  padding:14px 26px;border-radius:var(--r-pill);transition:background-color .18s,color .18s,transform .18s;
+}
+.cta:hover{background:var(--ink);color:var(--bg)}
+.cta:active{transform:scale(.98)}
+.cta svg{width:17px;height:17px;display:block}
+.hero-stats{display:flex;gap:clamp(20px,3vw,46px);margin:0}
+.hero-stats div{display:flex;flex-direction:column;gap:3px}
+.hero-stats dt{font-family:var(--mono);font-size:10.5px;color:var(--muted);letter-spacing:.06em}
+.hero-stats dd{margin:0;font-family:var(--mono);font-size:14px;font-weight:500;color:var(--ink)}
+
+/* 首屏底部的真实截图带 */
+.hero-strip{display:flex;gap:12px;width:100%;padding:0 12px;margin-top:auto;height:clamp(180px,29vh,320px);flex:none}
+.hero-strip figure{margin:0;position:relative;flex:var(--f,1);min-width:0;border-radius:10px;overflow:hidden;background:var(--bg-2)}
+.hero-strip img{display:block;width:100%;height:100%;object-fit:cover}
+.hero-strip .s-portrait{object-position:50% 0%}
+@media(max-width:900px){
+  .hero-strip{height:clamp(150px,22vh,210px);gap:8px;padding:0 8px}
+  .hero-strip figure:nth-child(n+4){display:none}
+  .hero-strip figure:nth-child(3){flex:.9}
+}
+@media(max-width:560px){
+  .hero{padding-top:104px}
+  .hero-stats{gap:18px 22px;flex-wrap:wrap}
+}
+
+/* ===== 跑马灯字条 ===== */
+.ticker{position:relative;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg);padding:14px 0}
+.ticker-track{display:flex;align-items:center;width:max-content;animation:tick 40s linear infinite;will-change:transform}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-track span{font-family:var(--display);font-size:clamp(30px,4.3vw,62px);line-height:1;letter-spacing:.02em;text-transform:uppercase;color:var(--ink);white-space:nowrap;padding:0 .32em}
+.ticker-track i{display:block;width:clamp(9px,1vw,14px);height:clamp(9px,1vw,14px);background:var(--lime);transform:rotate(45deg);flex:none}
+@keyframes tick{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+/* ===== 仓库列表 ===== */
+.works{padding-top:clamp(56px,8vw,110px);padding-bottom:clamp(72px,10vw,140px)}
+.works-head{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:20px 36px;padding-bottom:22px}
+.works-title{display:flex;align-items:baseline;gap:14px;margin:0}
+.works-title h2{margin:0;font-size:clamp(24px,2.3vw,34px);font-weight:500;letter-spacing:.02em;line-height:1.2}
+.works-title p{margin:0;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px;font-family:var(--mono);font-size:12.5px}
+.langs{display:flex;align-items:center;gap:2px}
+.langs button{background:none;border:0;border-bottom:1px solid transparent;padding:5px 9px;color:var(--muted);font-family:var(--mono);font-size:12.5px;transition:color .15s,border-color .15s;white-space:nowrap}
+.langs button:first-child{padding-left:0}
+.langs button:hover{color:var(--ink)}
+.langs button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--lime)}
+.langs button em{font-style:normal;color:var(--muted);font-size:11px;margin-left:4px}
+.search{display:flex;align-items:center;border-bottom:1px solid var(--line-strong);padding-bottom:2px;transition:border-color .15s}
+.search:focus-within{border-bottom-color:var(--lime)}
+.search input{background:none;border:0;outline:0;color:var(--ink);font-family:var(--mono);font-size:12.5px;width:min(36vw,176px);padding:3px 0}
+.search input::placeholder{color:var(--muted);opacity:.85}
+.search input::-webkit-search-cancel-button{-webkit-appearance:none}
+.sort{display:flex;align-items:center}
+.sort select{background:transparent;border:0;border-bottom:1px solid var(--line-strong);color:var(--ink);font-family:var(--mono);font-size:12.5px;padding:4px 0;outline:0;cursor:pointer}
+.sort select:focus-visible{border-bottom-color:var(--lime)}
+.sort option{background:var(--bg-2);color:var(--ink)}
+
+.list{border-top:1px solid var(--line)}
+.work{border-bottom:1px solid var(--line);scroll-margin-top:76px}
+.work[hidden]{display:none}
+.work-row{
+  display:grid;width:100%;padding:clamp(26px,3.3vw,44px) 0;background:none;border:0;text-align:left;color:inherit;
+  grid-template-columns:minmax(0,1fr) auto;
+  grid-template-areas:"name name" "desc meta";
+  align-items:end;column-gap:28px;row-gap:clamp(10px,1.4vw,18px);
+}
+.work-name{
+  grid-area:name;display:block;
+  font-family:var(--display);font-weight:400;font-size:clamp(40px,9.2vw,148px);line-height:.85;letter-spacing:.008em;text-transform:uppercase;
+  color:var(--ink);transform-origin:left center;transition:transform .5s var(--ease),color .25s ease;will-change:transform;
+}
+.work-desc{grid-area:desc;max-width:47em;font-size:clamp(14.5px,1.14vw,16.5px);line-height:1.72;color:#9C9EA2;transition:color .25s ease}
+.work-meta{grid-area:meta;display:flex;align-items:center;gap:clamp(14px,1.9vw,28px);justify-self:end;font-family:var(--mono);font-size:12px;color:#9C9EA2;white-space:nowrap}
+.work-meta .lang{display:inline-flex;align-items:center;gap:7px}
+.work-meta .lang i{display:block;width:8px;height:8px;border-radius:50%;background:var(--c,var(--muted));flex:none}
+.work-meta .plus{display:inline-flex;color:var(--ink);transition:transform .45s var(--ease),color .22s ease}
+.work-meta .plus svg{display:block;width:22px;height:22px}
+.work-thumb{display:none}
+.work-row:hover .work-name,.work-row:focus-visible .work-name{transform:translateX(clamp(8px,1vw,16px))}
+.work-row:hover .work-desc,.work-row:focus-visible .work-desc{color:#D2CFC7}
+.work-row:hover .plus,.work-row:focus-visible .plus{color:var(--lime)}
+.work.open .work-name{color:var(--lime)}
+.work.open .work-desc{color:#D2CFC7}
+.work.open .plus{color:var(--lime);transform:rotate(45deg)}
+
+/* 展开面板 */
+.panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.2,.8,.2,1)}
+.panel-in{overflow:hidden;min-height:0}
+.work.open .panel{grid-template-rows:1fr}
+.panel-body{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(26px,3vw,44px) clamp(32px,4.6vw,76px);padding:clamp(2px,.8vw,8px) 0 clamp(42px,4.8vw,68px)}
+.panel-body.no-media{grid-template-columns:minmax(0,1fr)}
+.panel-body.no-media .panel-copy{max-width:46em}
+.panel-copy{min-width:0}
+.note{margin:0;max-width:42em;font-size:clamp(15.5px,1.25vw,17px);line-height:1.95;color:#DEDBD3}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.topics li{font-family:var(--mono);font-size:11.5px;line-height:1.6;color:var(--muted);padding:2px 10px;border:1px solid var(--line);border-radius:var(--r-pill)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-family:var(--sans);font-weight:500;font-size:14px;letter-spacing:.01em;padding:11px 22px;border-radius:var(--r-pill);border:1px solid transparent;transition:background-color .18s,color .18s,border-color .18s,transform .18s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--lime);color:var(--lime-ink);font-weight:700}
+.btn-primary:hover{background:var(--ink);color:var(--bg)}
+.btn-ghost{border-color:var(--line-strong);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 18px;margin:30px 0 0;padding-top:20px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px}
+.facts dt{margin:0;font-size:11px;color:var(--muted);letter-spacing:.04em;white-space:nowrap}
+.facts dd{margin:0;text-align:right;color:#D6D3CB;overflow-wrap:anywhere}
+
+/* 媒体 */
+.media{display:flex;flex-direction:column;gap:18px;min-width:0}
+.media figure{margin:0}
+.media img{display:block;width:100%;height:auto;border-radius:var(--r-media);border:1px solid rgba(242,239,231,.1);background:var(--bg-2);box-shadow:0 2px 6px rgba(0,0,0,.4),0 30px 70px -24px rgba(0,0,0,.78)}
+.media figcaption{margin-top:9px;font-family:var(--mono);font-size:11px;line-height:1.65;color:var(--muted)}
+.media-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.phones img{border-radius:22px}
+
+/* hybrid-engine 数字海报 + 相图 */
+.stat-poster{background:#101216;border:1px solid var(--line);border-radius:var(--r-media);padding:clamp(22px,2.6vw,38px);box-shadow:0 2px 6px rgba(0,0,0,.4),0 30px 70px -24px rgba(0,0,0,.78)}
+.stat-poster .big{display:block;font-family:var(--display);font-weight:400;font-size:clamp(64px,7.2vw,116px);line-height:.9;letter-spacing:.01em;color:var(--lime)}
+.stat-poster p{margin:clamp(12px,1.4vw,18px) 0 0;max-width:33em;font-size:15px;line-height:1.85;color:#D6D3CB}
+.phase-chart{display:block;width:100%;height:auto;margin-top:clamp(18px,2.2vw,28px);padding-top:clamp(16px,2vw,22px);border-top:1px solid var(--line)}
+.pc-h{font-family:var(--mono);font-weight:500;font-size:10px;fill:#8B8E93;letter-spacing:.04em}
+.pc-g{font-family:var(--mono);font-weight:500;font-size:11px;fill:#F2EFE7}
+.pc-l{font-family:var(--mono);font-weight:400;font-size:10.5px;fill:#8B8E93}
+.pc-v{font-family:var(--mono);font-weight:500;font-size:10.5px;fill:#F2EFE7}
+.pc-t{font-family:var(--mono);font-weight:400;font-size:10px;fill:#8B8E93}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:clamp(16px,2vw,24px);font-family:var(--mono)}
+.stat-grid b{display:block;font-size:18px;font-weight:500;line-height:1.3;color:var(--ink)}
+.stat-grid span{display:block;margin-top:4px;font-size:10.5px;line-height:1.55;color:var(--muted)}
+.stat-poster figcaption{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-family:var(--mono);font-size:10.5px;line-height:1.6;color:var(--muted)}
+.empty{margin:0;padding:52px 0 6px;font-family:var(--mono);font-size:13px;color:var(--muted)}
+
+/* 鼠标跟随预览 */
+.preview{position:fixed;left:0;top:0;z-index:40;display:none;width:min(430px,32vw);aspect-ratio:16/10;border-radius:14px;overflow:hidden;pointer-events:none;background:#101216;border:1px solid rgba(242,239,231,.16);box-shadow:0 12px 28px rgba(0,0,0,.45),0 50px 110px -24px rgba(0,0,0,.82);opacity:0;transition:opacity .2s ease;will-change:transform,opacity}
+.preview.on{opacity:1}
+.preview img{display:block;width:100%;height:100%;object-fit:cover}
+.preview.pv-portrait img{object-position:50% 0%}
+.pv-stat{display:flex;flex-direction:column;justify-content:space-between;width:100%;height:100%;padding:26px 28px;background:#101216}
+.pv-stat b{font-family:var(--display);font-weight:400;font-size:clamp(46px,4.4vw,66px);line-height:.9;letter-spacing:.01em;color:var(--lime)}
+.pv-stat span{max-width:24em;font-family:var(--mono);font-size:11.5px;line-height:1.6;color:#A9A69E}
+
+/* ===== 页脚 ===== */
+.foot{border-top:1px solid var(--line);padding:clamp(48px,7vw,96px) 0 40px}
+.foot-big{margin:0 0 clamp(26px,3.4vw,44px);font-family:var(--display);font-weight:400;font-size:clamp(36px,6.2vw,100px);line-height:.96;letter-spacing:.012em;text-transform:uppercase;color:var(--ink);overflow-wrap:anywhere}
+.foot-big a{color:var(--lime);text-decoration:none;border-bottom:clamp(3px,.5vw,7px) solid var(--lime);transition:color .2s,border-color .2s;overflow-wrap:anywhere}
+.foot-big a:hover{color:var(--ink);border-color:var(--ink)}
+.foot-meta{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:16px 48px;padding-top:20px;border-top:1px solid var(--line);font-family:var(--mono);font-size:11.5px;line-height:1.85;color:var(--muted)}
+.foot-meta p{margin:0;max-width:58em}
+.who{display:inline-flex;align-items:center;gap:10px;color:var(--ink-2);white-space:nowrap}
+.who img{display:block;width:26px;height:26px;border-radius:50%;filter:grayscale(1) contrast(1.05)}
+
+/* ===== 响应式 ===== */
+@media(max-width:1000px){
+  .panel-body{grid-template-columns:minmax(0,1fr)}
+  .panel-body .media{order:-1}
+}
+@media(max-width:900px){
+  .work-row{grid-template-columns:minmax(0,1fr);grid-template-areas:"name" "thumb" "desc" "meta";row-gap:14px}
+  .work-name{font-size:clamp(36px,11.4vw,88px)}
+  .work-thumb{display:block;grid-area:thumb;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--bg-2);border:1px solid var(--line)}
+  .work-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+  .work.open .work-thumb{display:none}
+  .work-thumb .thumb-stat{display:flex;flex-direction:column;justify-content:center;gap:4px;width:100%;height:100%;padding:20px 24px;background:#101216}
+  .thumb-stat b{font-family:var(--display);font-weight:400;font-size:46px;line-height:.9;color:var(--lime);letter-spacing:.01em}
+  .thumb-stat span{font-family:var(--mono);font-size:11px;line-height:1.5;color:var(--muted)}
+  .work-meta{justify-self:start;gap:16px 20px;flex-wrap:wrap}
+  .preview{display:none!important}
+}
+@media(max-width:560px){
+  .controls{width:100%;gap:12px 16px}
+  .search{flex:1 1 100%}
+  .search input{width:100%}
+  .media-row{grid-template-columns:1fr}
+  .stat-grid{grid-template-columns:1fr;gap:12px}
+  .stat-grid div{display:flex;align-items:baseline;gap:10px}
+  .stat-grid span{margin-top:0}
+  .phones{gap:12px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .ticker-track{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <div class="bar-in">
+    <a class="bar-brand" href="#top" aria-label="Bullobis 仓库索引首页"><i aria-hidden="true"></i>BULLOBIS</a>
+    <p class="bar-mid">公开仓库，都在这一页</p>
+    <a class="bar-link" href="https://github.com/Bullobis" target="_blank" rel="noopener">github.com/Bullobis</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== 首屏：巨字 + 真实截图带 ===== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="hero-lead">这里收着 Bullobis 在 GitHub 上的公开仓库。有跑在 NASA 实测月面数据上的生存游戏，有能直接打开玩的《流浪地球》同人，有用真实果蝇大脑驱动一生的手机游戏，也有塞进手机里离线跑的 DeepSeek、把屏幕当芯片的硬件实验。点开任意一个，能看到它<b>是什么、做到哪一步、代码在哪儿</b>。</p>
+      <h1 class="hero-title" id="hero-title">BULLOBIS</h1>
+      <div class="hero-foot">
+        <a class="cta" href="https://github.com/Bullobis" target="_blank" rel="noopener">去 GitHub 看 <svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg></a>
+        <dl class="hero-stats">
+          <div><dt>仓库</dt><dd id="s-repos">7</dd></div>
+          <div><dt>星标</dt><dd id="s-stars">19</dd></div>
+          <div><dt>主语言</dt><dd id="s-langs">4</dd></div>
+          <div><dt>快照</dt><dd id="s-synced">2026-12-22</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="hero-strip" aria-hidden="true">
+      <figure style="--f:1.75"><img src="assets/lunar-surface.webp" width="1200" height="560" alt="" fetchpriority="high" decoding="async"></figure>
+      <figure style="--f:1.3"><img src="assets/chip-channel.webp" width="1400" height="644" alt=""></figure>
+      <figure style="--f:.62"><img class="s-portrait" src="assets/ds-voice.webp" width="560" height="1212" alt=""></figure>
+      <figure style="--f:1.5"><img src="assets/wef-truck.webp" width="1280" height="720" alt="" fetchpriority="high" decoding="async"></figure>
+      <figure style="--f:1.35"><img src="assets/kevrai-site.webp" width="1280" height="800" alt=""></figure>
+    </div>
+  </section>
+
+  <!-- ===== 跑马灯 ===== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>hybrid-engine</span><i></i><span>wandering-earth-fire</span><i></i><span>lunar-outpost</span><i></i><span>drosophila-brain-life</span><i></i><span>deepseek-local</span><i></i><span>screen-as-chip</span><i></i><span>kevrai-omni</span><i></i>
+      <span>hybrid-engine</span><i></i><span>wandering-earth-fire</span><i></i><span>lunar-outpost</span><i></i><span>drosophila-brain-life</span><i></i><span>deepseek-local</span><i></i><span>screen-as-chip</span><i></i><span>kevrai-omni</span><i></i>
+    </div>
+  </div>
+
+  <!-- ===== 仓库 ===== -->
+  <section class="works wrap" id="works" aria-labelledby="works-title">
+    <div class="works-head">
+      <div class="works-title">
+        <h2 id="works-title">仓库</h2>
+        <p id="count" aria-live="polite">7 / 7</p>
+      </div>
+      <div class="controls" role="group" aria-label="筛选与排序">
+        <div class="langs" id="langs" role="group" aria-label="按主语言筛选"></div>
+        <label class="search">
+          <span class="sr">搜索仓库</span>
+          <input id="q" type="search" placeholder="搜仓库名、关键词" autocomplete="off" spellcheck="false">
+        </label>
+        <label class="sort">
+          <span class="sr">排序方式</span>
+          <select id="sort">
+            <option value="pushed">按最近推送</option>
+            <option value="stars">按星标数</option>
+            <option value="created">按创建时间</option>
+            <option value="name">按名称</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="list" id="list"></div>
+    <p class="empty" id="empty" hidden>没有匹配的仓库。换个词，或者把筛选清掉。</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-big">代码都在 <a href="https://github.com/Bullobis" target="_blank" rel="noopener">github.com/Bullobis</a></p>
+    <div class="foot-meta">
+      <span class="who"><img src="assets/avatar.webp" alt="" width="26" height="26">Bullobis</span>
+      <p id="sync-note">列表在页面打开时会向 GitHub 取一次最新结果；取不到就显示 2026-12-22 的快照。</p>
+    </div>
+  </div>
+</footer>
+
+<div class="preview" id="preview" aria-hidden="true"></div>
+
+<script id="repo-exclude" type="application/json">[3857024957]</script>
+<script id="repo-data" type="application/json">[{"name":"deepseek-local","desc":"DeepSeek(local)：单文件网页复刻 + Android 本地大模型推理 APK（llama-server / GGUF / aishell3 离线 TTS / 知识库）","note":"前端就是一个约 900 KB 的 index.html，没有用任何框架；APK 里带着交叉编译的 arm64 llama-server，GGUF 模型在手机上离线推理，对话不出手机。离线中文语音用 sherpa-onnx + aishell3 VITS，174 个音色。README 写明了：这是非官方个人学习作品，和 DeepSeek 官方无关。当前 APK 是 DeepSeek-local-3.27.apk（arm64-v8a，Android 9+，约 58 MB）。","lang":"HTML","stars":0,"forks":0,"issues":0,"sizeKb":2412,"created":"2026-12-19","pushed":"2026-12-21","pushedAt":"2026-12-21T14:50:43Z","license":"MIT","licenseText":"MIT","topics":["aishell3","android","deepseek","gguf","llama-cpp","local-llm","offline-tts","sherpa-onnx","single-file-html","webview"],"links":[{"label":"在 GitHub 打开","href":"https://github.com/Bullobis/deepseek-local"},{"label":"下载 APK（Releases）","href":"https://github.com/Bullobis/deepseek-local/releases/latest"}]},{"name":"screen-as-chip","desc":"把手机屏幕当芯片：每个 LED 像素 = 1 bit，屏幕存储/运算实验 + ScreenChip Android APK（含相机扫屏解码）。Can a phone screen act as a chip? Reproducible experiments + zero-dependency Android app.","note":"把「屏幕能不能当芯片」拆成了几组可复现的实验：帧缓冲逐位回环、相机通道建模、只拿屏幕当状态元的元胞自动机加法器、手机录像接收。结论也写在 README 里：真正长期存东西的是 GPU 帧缓冲，面板电容只够撑一帧（16.7 ms），屏幕更像一块约 200 Mbit/s 的并行光输出口；用 12 MP 相机拍，实用的格子是 4–8 像素，1 像素 1 bit 得靠 50 MP 加近微距。APK 现在到 v1.7，约 74 KB，Android 7.0 以上。","lang":"Java","stars":0,"forks":0,"issues":0,"sizeKb":30198,"created":"2026-12-19","pushed":"2026-12-21","pushedAt":"2026-12-21T14:32:04Z","license":"MIT","licenseText":"MIT","topics":["android","apk","camera2","computer-science-experiment","optical-communication","pixel","qr-alternative","reedsolomon","screen","screen-as-chip"],"links":[{"label":"在 GitHub 打开","href":"https://github.com/Bullobis/screen-as-chip"},{"label":"下载 APK · 约 74 KB","href":"https://github.com/Bullobis/screen-as-chip/raw/main/dist/ScreenChip-v1.7.apk"}]},{"name":"hybrid-engine","desc":"Runnable prototype joining Magnitude tiered expert streaming, MiniMax MoE/MTP and MNN low-bit kernels - with measured conditions under which MTP prefetching wins","note":"纯 Python、不需要 GPU 的可运行原型：把驻留 / 预取 / 投机回滚的策略层、4 KiB 对齐的直读文件后端、MNN 风格的低比特执行层接到一起，重点在测出预取命中率和投机读放大在什么条件下划算。README 特意说明它不是 GPU kernel，也不是三个上游引擎的 fork。v1.5.0 补了 Whisper-tiny、Piper VITS 和 sd-turbo 三条 numpy 管线；现在到 v1.8.0，加了手写 AVX2+FMA 内核（Q4 GEMV 专家矩阵单线程 3.49 → 6.67 GB/s），并在 2 核 4 GB 的无 GPU 机器上把 35B 级 MoE 跑出了 token。","lang":"Python","stars":0,"forks":0,"issues":0,"sizeKb":11311,"created":"2026-12-13","pushed":"2026-12-20","pushedAt":"2026-12-20T23:26:06Z","license":"MIT","licenseText":"MIT","topics":["inference-engine","magnitude","minimax","mnn","moe","nvme","python","quantization","research-prototype","speculative-decoding"],"links":[{"label":"在 GitHub 打开","href":"https://github.com/Bullobis/hybrid-engine"}]},{"name":"kevrai-omni","desc":"一键本地 AI 工作站：模型市场（多源测速+断点续传）、llama.cpp+MNN 双引擎、多芯片检测（NVIDIA/AMD ROCm/华为昇腾）、LLM/TTS/图像/视频/3D/超分、Agent 助手；Electron + 原生 JS + Python sidecar，数据默认本地 / One-stop local AI workstation","note":"Electron 外壳加一个本地 Python（FastAPI）sidecar，模型目录、下载、引擎调度和推理都归 sidecar 管，数据默认落在本机。README 当前标的版本是 v4.19.4，Release 里有 Linux（deb / AppImage）、macOS（arm64 / x64）和 Windows 安装包。许可不是标准开源许可，是 Kevrai Omni Community License v2.5。","lang":"Python","stars":19,"forks":3,"issues":16,"sizeKb":85444,"created":"2026-08-09","pushed":"2026-12-20","pushedAt":"2026-12-20T05:40:04Z","license":"NOASSERTION","licenseText":"Kevrai Omni Community License v2.5","topics":["3d-generation","ai-agent","electron","llama-cpp","llm","local-ai","mnn","model-manager","offline-first","text-to-image","text-to-video","tts"],"links":[{"label":"在 GitHub 打开","href":"https://github.com/Bullobis/kevrai-omni"},{"label":"官网 kevrai.dpdns.org","href":"https://kevrai.dpdns.org/"},{"label":"v4.19.4 安装包","href":"https://github.com/Bullobis/kevrai-omni/releases/tag/v4.19.4"}]},{"name":"wandering-earth-fire","desc":"流浪地球：火种 —— 四幕同人 3D 网页游戏（three.js 单文件构建，支持桌面与移动端）","note":"四幕分别是：行星发动机找故障再拆解点火；冰原上开履带运载车送火石；坐太空电梯轿厢上升对接空间站；出舱拉闸、拿伏特加砸 MOSS 的红眼，最后瞄准木星点火。整个游戏是一个 HTML 文件，v6 塞进 NASA Z2 宇航服和履带运输车模型后到 27.47 MB，双击就能离线玩。作者原创代码是 MIT，但运载车模型来源仓库没有给开源许可，README 写明只建议个人学习、别商用。","lang":"JavaScript","stars":0,"forks":0,"issues":0,"sizeKb":27218,"created":"2026-12-20","pushed":"2026-12-20","pushedAt":"2026-12-20T04:33:28Z","license":"NOASSERTION","licenseText":"MIT（第三方素材见 NOTICE）","topics":["fan-game","game","single-file","threejs","wandering-earth","webgl"],"links":[{"label":"在 GitHub 打开","href":"https://github.com/Bullobis/wandering-earth-fire"},{"label":"在线试玩","href":"https://bullobis.github.io/wandering-earth-fire/"}]},{"name":"drosophila-brain-life","desc":"果蝇大脑驱动的果蝇一生模拟：FlyWire 全脑连接组（138,639 神经元）+ LIF 仿真，Android APK（2D 神经运行器 + 3D 上帝之手）","note":"脑是真的：FlyWire FAFB v783 全脑连接组，138,639 个神经元、2,700,513 条突触，LIF 参数取自 Shiu et al. 2024。README 把「真在哪」分了三层讲：数据是真的；神经动力学可复现（逼近脉冲让 DNp01 放电约 10 Hz，糖饱后掉到约 0 Hz）；脑到腿的运动解码是自己接的标定接口，不冒充连接组解出来的。3D 版 APK 89 KB，首次启动会下载 20 MB 的连接包。","lang":"Java","stars":0,"forks":0,"issues":0,"sizeKb":1398,"created":"2026-12-20","pushed":"2026-12-20","pushedAt":"2026-12-20T01:35:50Z","license":"MIT","licenseText":"MIT","topics":["3d","android","brain-simulation","connectome","drosophila","flywire","java","lif","neuroscience","simulation"],"links":[{"label":"在 GitHub 打开","href":"https://github.com/Bullobis/drosophila-brain-life"},{"label":"下载 APK（Releases）","href":"https://github.com/Bullobis/drosophila-brain-life/releases/latest"}]},{"name":"lunar-outpost","desc":"月面前哨 · 基于 NASA LRO/LOLA 真实月面数据、真实天象的 3D 月球探索生存游戏（WebGL + Android WebView）","note":"地形不是随机生成的：每个着陆点的 .dem 文件，就是该区域从 NASA LRO LOLA / SELENE 的 SLDEM2015 里截出来的实测高程，30 km 范围、约 59 m 一格。天空按设备当前时间算，J2000 轨道根数解开普勒方程，再换算到月面地平坐标，太阳、地球和八大行星会跟着日期走。有纯静态 Web 版，也有资源全部离线内嵌的 Android WebView 版。","lang":"JavaScript","stars":0,"forks":0,"issues":0,"sizeKb":46174,"created":"2026-12-19","pushed":"2026-12-19","pushedAt":"2026-12-19T00:24:27Z","license":"MIT","licenseText":"MIT","topics":[],"links":[{"label":"在 GitHub 打开","href":"https://github.com/Bullobis/lunar-outpost"}]}]</script>
+<script>
+(function () {
+  'use strict';
+
+  // ===== 数据 =====
+  var snapshot = [];
+  try { snapshot = JSON.parse(document.getElementById('repo-data').textContent) || []; } catch (e) { snapshot = []; }
+
+  // 排除名单里存的是仓库名的 32 位 FNV-1a 哈希：草稿、私用中转的仓库不上这一页
+  var EXCLUDE = [];
+  try { EXCLUDE = JSON.parse(document.getElementById('repo-exclude').textContent) || []; } catch (e) { EXCLUDE = []; }
+  var EXCLUDE_SET = {};
+  EXCLUDE.forEach(function (n) { EXCLUDE_SET[n] = true; });
+  function fnv1a(str) {
+    var h = 2166136261;
+    for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
+    return h >>> 0;
+  }
+  function isExcluded(name) { return !!EXCLUDE_SET[fnv1a(String(name || '').toLowerCase())]; }
+  // 私有仓库、fork 和排除名单里的仓库一律不显示（实时结果也会再过一遍）
+  function keep(r) { return !!(r && r.name && !r.fork && !r.private && !isExcluded(r.name)); }
+  snapshot = snapshot.filter(keep);
+
+  var SNAPSHOT_DATE = (document.getElementById('s-synced').textContent || '').trim();
+  var state = { lang: '全部', q: '', sort: 'pushed', open: {} };
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var LANG_COLOR = { Python: '#4B8BBE', HTML: '#E4633A', JavaScript: '#E8D44D', Java: '#B07219', TypeScript: '#3178C6', C: '#8C8C8C', Shell: '#89E051', Rust: '#DEA584', Go: '#00ADD8' };
+  var LANG_FIX = { Javascript: 'JavaScript', Typescript: 'TypeScript', Html: 'HTML', Css: 'CSS' };
+
+  // 一句短介绍，按各仓库 README 写
+  var TAGLINE = {
+    'hybrid-engine': '纯 Python、不依赖 GPU 的推理原型。把三级专家流式、MTP 投机预取和低比特内核接在一起，测它们在什么条件下划算。',
+    'wandering-earth-fire': '《流浪地球》同人 3D 网页游戏，四幕剧情从行星发动机一路演到空间站和 MOSS。three.js 和全部模型打包成一个 HTML 文件，双击就能离线玩。',
+    'lunar-outpost': '跑在 NASA LRO/LOLA 实测高程上的 3D 月面生存游戏。天空按设备当前时间算，太阳、地球和八大行星都在该在的位置。',
+    'drosophila-brain-life': '用 FlyWire 成年果蝇全脑连接组（138,639 个神经元）加 LIF 仿真驱动的果蝇一生，跑在 Android 手机上。你是厨房的主人，它自己决定吃不吃、往哪逃。',
+    'deepseek-local': '一个约 900 KB 的单文件网页复刻，加一个把 llama-server 和 GGUF 模型塞进手机、离线推理的 Android APK。',
+    'screen-as-chip': '每个 LED 像素当 1 bit：帧缓冲回环、相机读屏、屏幕加法器，还有能扫屏解码的 ScreenChip APK。',
+    'kevrai-omni': 'Electron 加 Python sidecar 的本地 AI 工作站。模型市场、多引擎推理、语音和视频生成都在一台电脑上跑。'
+  };
+
+  // ===== 真实素材的像素尺寸（写进 width/height，展开时页面不跳） =====
+  var DIM = {
+    'avatar.webp': [200, 200], 'chip-apk.webp': [1400, 414], 'chip-channel.webp': [1400, 644],
+    'ds-settings.webp': [560, 1244], 'ds-voice.webp': [560, 1212], 'hero-sky.webp': [1200, 560],
+    'kevrai-site.webp': [1280, 800], 'lunar-map.webp': [1200, 560], 'lunar-surface.webp': [1200, 560],
+    'wef-truck.webp': [1280, 720], 'wef-engine.webp': [1280, 720], 'wef-elevator.webp': [1280, 720],
+    'wef-moss.webp': [960, 540], 'fly-adult.webp': [960, 540], 'fly-kitchen.webp': [960, 540], 'fly-apple.webp': [480, 270]
+  };
+  var A = 'assets/';
+  var PLUS_SVG = '<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg>';
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function imgTag(src, alt, eager) {
+    var d = DIM[src] || [1200, 675];
+    return '<img src="' + A + src + '" width="' + d[0] + '" height="' + d[1] + '" alt="' + esc(alt || '') + '"' + (eager ? '' : ' loading="lazy"') + ' decoding="async">';
+  }
+  function fig(src, alt, cap) {
+    return '<figure>' + imgTag(src, alt) + '<figcaption>' + esc(cap) + '</figcaption></figure>';
+  }
+
+  // hybrid-engine：K=2（MTP 扩窗）对 K=0 的吞吐比。数字逐条来自仓库 phase_results.json 的 mtp_fixed_w 字段（W=1）。
+  var CHART_SVG = '<svg class="phase-chart" viewBox="0 0 640 322" role="img" aria-label="MTP 扩窗相对基线的吞吐比：路由惯性大于 0 的 8 组全部高于 1，惯性为 0 的 4 组低于 1" xmlns="http://www.w3.org/2000/svg"><text x="0" y="24" class="pc-h">带宽 MB/s / 内存 MB</text><text x="381.0" y="24" class="pc-h">K=0 基线</text><text x="0" y="55" class="pc-g">惯性 0</text><text x="98" y="53.5" class="pc-l">3.5 / 2</text><rect x="150" y="44" width="150" height="11" fill="#1B1E23"/><rect x="150" y="44" width="185.2" height="11" fill="#FF7A59"/><text x="342.2" y="53.5" class="pc-v">0.823×</text><text x="98" y="70.5" class="pc-l">3.5 / 8</text><rect x="150" y="61" width="150" height="11" fill="#1B1E23"/><rect x="150" y="61" width="184.0" height="11" fill="#FF7A59"/><text x="341.0" y="70.5" class="pc-v">0.818×</text><text x="98" y="87.5" class="pc-l">14 / 2</text><rect x="150" y="78" width="150" height="11" fill="#1B1E23"/><rect x="150" y="78" width="189.2" height="11" fill="#FF7A59"/><text x="346.2" y="87.5" class="pc-v">0.841×</text><text x="98" y="104.5" class="pc-l">14 / 8</text><rect x="150" y="95" width="150" height="11" fill="#1B1E23"/><rect x="150" y="95" width="185.2" height="11" fill="#FF7A59"/><text x="342.2" y="104.5" class="pc-v">0.823×</text><text x="0" y="143" class="pc-g">惯性 0.55</text><text x="98" y="141.5" class="pc-l">3.5 / 2</text><rect x="150" y="132" width="150" height="11" fill="#1B1E23"/><rect x="150" y="132" width="377.3" height="11" fill="#D8FF4F"/><text x="534.3" y="141.5" class="pc-v">1.677×</text><text x="98" y="158.5" class="pc-l">3.5 / 8</text><rect x="150" y="149" width="150" height="11" fill="#1B1E23"/><rect x="150" y="149" width="375.5" height="11" fill="#D8FF4F"/><text x="532.5" y="158.5" class="pc-v">1.669×</text><text x="98" y="175.5" class="pc-l">14 / 2</text><rect x="150" y="166" width="150" height="11" fill="#1B1E23"/><rect x="150" y="166" width="383.0" height="11" fill="#D8FF4F"/><text x="540.0" y="175.5" class="pc-v">1.702×</text><text x="98" y="192.5" class="pc-l">14 / 8</text><rect x="150" y="183" width="150" height="11" fill="#1B1E23"/><rect x="150" y="183" width="377.3" height="11" fill="#D8FF4F"/><text x="534.3" y="192.5" class="pc-v">1.677×</text><text x="0" y="231" class="pc-g">惯性 0.9</text><text x="98" y="229.5" class="pc-l">3.5 / 2</text><rect x="150" y="220" width="150" height="11" fill="#1B1E23"/><rect x="150" y="220" width="351.9" height="11" fill="#D8FF4F"/><text x="508.9" y="229.5" class="pc-v">1.564×</text><text x="98" y="246.5" class="pc-l">3.5 / 8</text><rect x="150" y="237" width="150" height="11" fill="#1B1E23"/><rect x="150" y="237" width="352.1" height="11" fill="#D8FF4F"/><text x="509.1" y="246.5" class="pc-v">1.565×</text><text x="98" y="263.5" class="pc-l">14 / 2</text><rect x="150" y="254" width="150" height="11" fill="#1B1E23"/><rect x="150" y="254" width="399.1" height="11" fill="#D8FF4F"/><text x="556.1" y="263.5" class="pc-v">1.774×</text><text x="98" y="280.5" class="pc-l">14 / 8</text><rect x="150" y="271" width="150" height="11" fill="#1B1E23"/><rect x="150" y="271" width="351.9" height="11" fill="#D8FF4F"/><text x="508.9" y="280.5" class="pc-v">1.564×</text><line x1="375.0" y1="40" x2="375.0" y2="296" stroke="#F2EFE7" stroke-opacity=".4" stroke-width="1" stroke-dasharray="3 4"/><line x1="150" y1="296" x2="608" y2="296" stroke="#F2EFE7" stroke-opacity=".25" stroke-width="1"/><line x1="150.0" y1="296" x2="150.0" y2="300" stroke="#F2EFE7" stroke-opacity=".4" stroke-width="1"/><text x="150.0" y="313" class="pc-t" text-anchor="middle">0.0×</text><line x1="262.5" y1="296" x2="262.5" y2="300" stroke="#F2EFE7" stroke-opacity=".4" stroke-width="1"/><text x="262.5" y="313" class="pc-t" text-anchor="middle">0.5×</text><line x1="375.0" y1="296" x2="375.0" y2="300" stroke="#F2EFE7" stroke-opacity=".4" stroke-width="1"/><text x="375.0" y="313" class="pc-t" text-anchor="middle">1.0×</text><line x1="487.5" y1="296" x2="487.5" y2="300" stroke="#F2EFE7" stroke-opacity=".4" stroke-width="1"/><text x="487.5" y="313" class="pc-t" text-anchor="middle">1.5×</text><line x1="600.0" y1="296" x2="600.0" y2="300" stroke="#F2EFE7" stroke-opacity=".4" stroke-width="1"/><text x="600.0" y="313" class="pc-t" text-anchor="middle">2.0×</text></svg>';
+  function statPoster() {
+    return '<figure class="stat-poster">' +
+      '<span class="big">1.56–1.77×</span>' +
+      '<p>两边都取 W=1 时，K=2 在路由惯性大于 0 的 8 组配置里全胜，吞吐是基线的 1.56 到 1.77 倍；惯性为 0 的 4 组反而小负，README 给的数是 0.82×。</p>' +
+      CHART_SVG +
+      '<div class="stat-grid">' +
+        '<div><b>8 / 8</b><span>惯性 &gt; 0 的配置全胜</span></div>' +
+        '<div><b>0.82×</b><span>惯性 = 0 时的吞吐比</span></div>' +
+        '<div><b>12 组</b><span>相图里 W=1 的配置数</span></div>' +
+      '</div>' +
+      '<figcaption>K=2 对 K=0 的吞吐比，W=1。数据来自仓库的 phase_results.json（mtp_fixed_w），不是示意值。</figcaption>' +
+    '</figure>';
+  }
+  var STAT_THUMB = '<div class="thumb-stat"><b>1.56–1.77×</b><span>MTP 扩窗在路由惯性 &gt; 0 时的吞吐倍数</span></div>';
+  var STAT_PREVIEW = '<div class="pv-stat"><b>1.56–1.77×</b><span>hybrid-engine：MTP 扩窗在路由惯性 &gt; 0 时的吞吐倍数</span></div>';
+
+  var MEDIA = {
+    'hybrid-engine': { preview: STAT_PREVIEW, portrait: false, thumb: STAT_THUMB, panel: statPoster() },
+    'wandering-earth-fire': {
+      preview: imgTag('wef-truck.webp', ''), portrait: false,
+      thumb: imgTag('wef-truck.webp', ''),
+      panel: fig('wef-truck.webp', '流浪地球：火种 第二幕：驾驶履带运输车在冰原上把火石送往行星发动机', '第二幕「冰原运载」：倒计时内过 3 个检查点，把火石送到行星发动机。') +
+        '<div class="media-row">' +
+          fig('wef-engine.webp', '流浪地球：火种 第一幕：行星发动机拆解与故障排查界面', '第一幕：环绕行星发动机找出 3 处故障，可以整机拆解后点火。') +
+          fig('wef-moss.webp', '流浪地球：火种 第四幕：主控站里的 MOSS 和手里的伏特加', '第四幕：主控站里的 MOSS。台面上有只伏特加，拿起来对准它的红眼。') +
+        '</div>'
+    },
+    'lunar-outpost': {
+      preview: imgTag('lunar-surface.webp', ''), portrait: false,
+      thumb: imgTag('lunar-surface.webp', ''),
+      panel: fig('lunar-surface.webp', '月面前哨游戏画面：月面与矿点，左上角是生命维持读数', '游戏内画面：月面与矿点，左上角是生命维持读数，头顶是任务目标。') +
+        '<div class="media-row">' +
+          fig('hero-sky.webp', '月面前哨的实时天象画面：银河与地球', '天空按设备当前时间算，地球和银河在真实方向上。') +
+          fig('lunar-map.webp', '月面前哨的着陆区选择界面', '着陆区取自人类真实着陆过的月面坐标。') +
+        '</div>'
+    },
+    'drosophila-brain-life': {
+      preview: imgTag('fly-adult.webp', ''), portrait: false,
+      thumb: imgTag('fly-adult.webp', ''),
+      panel: fig('fly-adult.webp', '果蝇的一生 3D：成虫特写', '成虫特写。画面没有用游戏引擎，是纯 Java 自己写的软件 3D 渲染器。') +
+        '<div class="media-row">' +
+          fig('fly-kitchen.webp', '果蝇的一生 3D：厨房台面，水果、果块和杯子', '3D「上帝之手」：厨房台面上的水果和杯子，蜘蛛、瓢虫、拍子和温湿度都在这儿放。') +
+          fig('fly-apple.webp', '果蝇的一生 3D：成虫停在苹果上', '成虫停在苹果上。卵、幼虫、蛹到成虫的一生按 1 真实秒 = 1 生物小时缩放，一轮约 15–20 分钟。') +
+        '</div>'
+    },
+    'deepseek-local': {
+      preview: imgTag('ds-voice.webp', ''), portrait: true,
+      thumb: imgTag('ds-voice.webp', ''),
+      panel: '<div class="phones">' +
+          '<figure>' + imgTag('ds-voice.webp', 'DeepSeek(local) 的朗读音色设置页') + '<figcaption>朗读音色：系统 TTS，加上内置的 aishell3 离线音色（174 人，30 MB 模型）。</figcaption></figure>' +
+          '<figure>' + imgTag('ds-settings.webp', 'DeepSeek(local) 的设置页') + '<figcaption>设置页里的开关都是真的：本地模型、知识库、推理方式、朗读音色。</figcaption></figure>' +
+        '</div>'
+    },
+    'screen-as-chip': {
+      preview: imgTag('chip-channel.webp', ''), portrait: false,
+      thumb: imgTag('chip-channel.webp', ''),
+      panel: fig('chip-channel.webp', '用相机读屏的符号错误率热力图：格子边长与离焦模糊的影响', '用相机读屏：格子边长和离焦模糊下，1 bit 与 2 bit 每格的符号错误率。') +
+        fig('chip-apk.webp', '实验七：APK 渲染的 268×103 帧经手机拍照后被逐位还原', '实验七：APK 渲染的 268×103 帧，被手机拍下来后 13 帧全部逐位还原。')
+    },
+    'kevrai-omni': {
+      preview: imgTag('kevrai-site.webp', ''), portrait: false,
+      thumb: imgTag('kevrai-site.webp', ''),
+      panel: fig('kevrai-site.webp', 'Kevrai Omni 官网首页截图', 'kevrai.dpdns.org 首页（2026-12-19 实拍）。左边是本地 AI 工作站的定位，右边是模型市场界面。')
+    }
+  };
+
+  // ===== 工具 =====
+  function normalizeLang(l) { return l ? (LANG_FIX[l] || l) : ''; }
+  function fmtSize(kb) {
+    if (!kb) return '—';
+    if (kb < 1024) return kb + ' KB';
+    if (kb < 1048576) return (kb / 1024).toFixed(kb / 1024 >= 100 ? 0 : 1) + ' MB';
+    return (kb / 1048576).toFixed(1) + ' GB';
+  }
+  function today() {
+    var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
+    return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+  }
+  function fromSnapshot(r) {
+    return {
+      name: r.name, desc: r.desc || '', note: r.note || '', lang: normalizeLang(r.lang),
+      stars: r.stars || 0, forks: r.forks || 0, issues: r.issues || 0, sizeKb: r.sizeKb || 0,
+      created: r.created || '', pushed: r.pushed || '', pushedAt: r.pushedAt || r.pushed || '',
+      license: r.license || '', licenseText: r.licenseText || '未声明', topics: r.topics || [],
+      links: r.links || [{ label: '在 GitHub 打开', href: 'https://github.com/Bullobis/' + r.name }], live: false
+    };
+  }
+  var base = {};
+  snapshot.forEach(function (r) { base[r.name] = r; });
+  function fromApi(r) {
+    var prev = base[r.name];
+    var spdx = (r.license && r.license.spdx_id) || '';
+    return {
+      name: r.name, desc: (r.description || '').trim(), note: prev && prev.note ? prev.note : '',
+      lang: normalizeLang(r.language || ''), stars: r.stargazers_count || 0, forks: r.forks_count || 0,
+      issues: r.open_issues_count || 0, sizeKb: r.size || 0, created: (r.created_at || '').slice(0, 10),
+      pushed: (r.pushed_at || '').slice(0, 10), pushedAt: r.pushed_at || '', license: spdx,
+      licenseText: prev && prev.licenseText ? prev.licenseText : (spdx && spdx !== 'NOASSERTION' ? spdx : (spdx === 'NOASSERTION' ? '自定义许可' : '未声明')),
+      topics: r.topics || [], links: prev && prev.links ? prev.links : [{ label: '在 GitHub 打开', href: r.html_url || ('https://github.com/Bullobis/' + r.name) }], live: true
+    };
+  }
+
+  var repos = snapshot.map(fromSnapshot);
+  var isLive = false;
+
+  // ===== 渲染 =====
+  var listEl = document.getElementById('list');
+  var langsEl = document.getElementById('langs');
+  var qEl = document.getElementById('q');
+  var sortEl = document.getElementById('sort');
+  var countEl = document.getElementById('count');
+  var emptyEl = document.getElementById('empty');
+  var syncNote = document.getElementById('sync-note');
+  var previewEl = document.getElementById('preview');
+
+  function languages() {
+    var m = {};
+    repos.forEach(function (r) { if (r.lang) m[r.lang] = (m[r.lang] || 0) + 1; });
+    return Object.keys(m).sort(function (a, b) { return m[b] - m[a] || a.localeCompare(b); }).map(function (k) { return { name: k, n: m[k] }; });
+  }
+  function renderLangs() {
+    var list = languages();
+    if (state.lang !== '全部' && !list.some(function (x) { return x.name === state.lang; })) state.lang = '全部';
+    var html = '<button type="button" data-lang="全部" aria-pressed="' + (state.lang === '全部') + '">全部<em>' + repos.length + '</em></button>';
+    list.forEach(function (l) {
+      html += '<button type="button" data-lang="' + esc(l.name) + '" aria-pressed="' + (state.lang === l.name) + '">' + esc(l.name) + '<em>' + l.n + '</em></button>';
+    });
+    langsEl.innerHTML = html;
+  }
+  function filtered() {
+    var q = state.q.trim().toLowerCase();
+    var out = repos.filter(function (r) {
+      if (state.lang !== '全部' && r.lang !== state.lang) return false;
+      if (!q) return true;
+      var hay = [r.name, r.desc, r.note, TAGLINE[r.name] || '', r.lang, (r.topics || []).join(' '), r.licenseText].join(' ').toLowerCase();
+      return q.split(/\s+/).every(function (w) { return hay.indexOf(w) !== -1; });
+    });
+    out.sort(function (a, b) {
+      if (state.sort === 'stars') return b.stars - a.stars || b.pushedAt.localeCompare(a.pushedAt);
+      if (state.sort === 'created') return b.created.localeCompare(a.created) || b.stars - a.stars;
+      if (state.sort === 'name') return a.name.localeCompare(b.name);
+      return b.pushedAt.localeCompare(a.pushedAt) || b.stars - a.stars;
+    });
+    return out;
+  }
+
+  function rowHtml(r) {
+    var m = MEDIA[r.name] || {};
+    var open = !!state.open[r.name];
+    var tagline = TAGLINE[r.name] || r.desc || '这个仓库还没有人工笔记，点开看 GitHub 上的原仓库。';
+    var note = r.note || (r.live ? '这个仓库是刚从 GitHub 同步过来的，还没有人工笔记。点下面的按钮去原仓库看。' : '这个仓库还没有人工笔记。');
+    var topics = (r.topics && r.topics.length)
+      ? '<ul class="topics" aria-label="话题标签">' + r.topics.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '';
+    var links = (r.links || []).map(function (l, idx) {
+      return '<a class="btn ' + (idx === 0 ? 'btn-primary' : 'btn-ghost') + '" href="' + esc(l.href) + '" target="_blank" rel="noopener">' + esc(l.label) + '</a>';
+    }).join('');
+    var color = LANG_COLOR[r.lang] || 'var(--muted)';
+    var isOpen = open ? ' open' : '';
+    return '<article class="work' + isOpen + '" data-name="' + esc(r.name) + '">' +
+      '<button class="work-row" type="button" id="row-' + esc(r.name) + '" aria-expanded="' + open + '" aria-controls="panel-' + esc(r.name) + '">' +
+        '<span class="work-name">' + esc(r.name) + '</span>' +
+        '<span class="work-thumb" aria-hidden="true">' + (m.thumb || '') + '</span>' +
+        '<span class="work-desc">' + esc(tagline) + '</span>' +
+        '<span class="work-meta">' +
+          '<span class="lang"><i style="--c:' + color + '" aria-hidden="true"></i>' + esc(r.lang || '—') + '</span>' +
+          '<span class="stars" title="GitHub 星标">★ ' + r.stars + '</span>' +
+          '<time datetime="' + esc(r.pushedAt || r.pushed) + '" title="最近一次推送">' + esc(r.pushed) + '</time>' +
+          '<span class="plus" aria-hidden="true">' + PLUS_SVG + '</span>' +
+        '</span>' +
+      '</button>' +
+      '<div class="panel" id="panel-' + esc(r.name) + '" role="region" aria-labelledby="row-' + esc(r.name) + '">' +
+        '<div class="panel-in"><div class="panel-body' + (m.panel ? '' : ' no-media') + '">' +
+          '<div class="panel-copy">' +
+            '<p class="note">' + esc(note) + '</p>' + topics +
+            '<div class="links">' + links + '</div>' +
+            '<dl class="facts">' +
+              '<dt>创建</dt><dd>' + esc(r.created || '—') + '</dd>' +
+              '<dt>最近推送</dt><dd>' + esc(r.pushed || '—') + '</dd>' +
+              '<dt>主语言</dt><dd>' + esc(r.lang || '—') + '</dd>' +
+              '<dt>体积</dt><dd>' + esc(fmtSize(r.sizeKb)) + '</dd>' +
+              '<dt>许可</dt><dd>' + esc(r.licenseText) + '</dd>' +
+              '<dt>星标与 Fork</dt><dd>' + r.stars + ' 与 ' + r.forks + '</dd>' +
+              '<dt>未关 Issue</dt><dd>' + r.issues + '</dd>' +
+            '</dl>' +
+          '</div>' +
+          (m.panel ? '<div class="media">' + m.panel + '</div>' : '') +
+        '</div></div>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function render() {
+    var rows = filtered();
+    listEl.innerHTML = rows.map(rowHtml).join('');
+    countEl.textContent = rows.length + ' / ' + repos.length;
+    emptyEl.hidden = rows.length !== 0;
+    listEl.hidden = rows.length === 0;
+    renderLangs();
+    updateStats();
+  }
+  function updateStats() {
+    var stars = 0, langs = {};
+    repos.forEach(function (r) { stars += r.stars; if (r.lang) langs[r.lang] = 1; });
+    document.getElementById('s-repos').textContent = repos.length;
+    document.getElementById('s-stars').textContent = stars;
+    document.getElementById('s-langs').textContent = Object.keys(langs).length;
+    document.getElementById('s-synced').textContent = isLive ? today() : SNAPSHOT_DATE;
+  }
+
+  // ===== 展开 / 收起 =====
+  function workEl(name) { return listEl.querySelector('.work[data-name="' + cssEsc(name) + '"]'); }
+  function setOpen(name, open, scroll) {
+    var el = workEl(name);
+    if (!el) return;
+    state.open[name] = open;
+    el.classList.toggle('open', open);
+    var btn = el.querySelector('.work-row');
+    if (btn) btn.setAttribute('aria-expanded', String(open));
+    try {
+      if (history.replaceState) history.replaceState(null, '', open ? '#' + name : location.pathname + location.search);
+    } catch (e) {}
+    if (open && scroll) {
+      setTimeout(function () {
+        el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+      }, 120);
+    }
+  }
+  function closeAll() {
+    Object.keys(state.open).forEach(function (n) {
+      if (state.open[n]) setOpen(n, false, false);
+    });
+    try { if (history.replaceState) history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+  }
+  function cssEsc(s) { return (window.CSS && CSS.escape) ? CSS.escape(s) : String(s).replace(/["\\]/g, '\\$&'); }
+
+  listEl.addEventListener('click', function (e) {
+    var btn = e.target.closest('.work-row');
+    if (!btn) return;
+    var art = btn.closest('.work');
+    var name = art.getAttribute('data-name');
+    hidePreview();
+    setOpen(name, !state.open[name], true);
+  });
+  langsEl.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-lang]');
+    if (!b) return;
+    state.lang = b.getAttribute('data-lang');
+    render();
+  });
+  var qTimer;
+  qEl.addEventListener('input', function () {
+    clearTimeout(qTimer);
+    qTimer = setTimeout(function () { state.q = qEl.value; render(); }, 90);
+  });
+  sortEl.addEventListener('change', function () { state.sort = sortEl.value; render(); });
+
+  // Esc 收起所有面板；焦点还给刚收起的那一行
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape' || e.defaultPrevented) return;
+    var openNames = Object.keys(state.open).filter(function (n) { return state.open[n]; });
+    if (!openNames.length) return;
+    hidePreview();
+    closeAll();
+    var el = workEl(openNames[openNames.length - 1]);
+    if (el) { var b = el.querySelector('.work-row'); if (b) b.focus({ preventScroll: true }); }
+  });
+  // 地址栏里的 hash 变了（前进/后退、手动改地址）就跟着打开或收起
+  window.addEventListener('hashchange', function () {
+    var h = location.hash.length > 1 ? decodeURIComponent(location.hash.slice(1)) : '';
+    var match = repos.filter(function (r) { return r.name === h; })[0];
+    if (match) {
+      if (!state.open[h]) setOpen(h, true, true);
+    } else if (h === '' || h === 'top' || h === 'works') {
+      closeAll();
+    }
+  });
+
+  // ===== 顶栏滚动状态 =====
+  var bar = document.getElementById('bar');
+  function onScrollBar() { bar.classList.toggle('scrolled', window.scrollY > 24); }
+  window.addEventListener('scroll', onScrollBar, { passive: true });
+  onScrollBar();
+
+  // ===== 鼠标跟随预览 =====
+  var finePointer = !!(window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches);
+  var pv = { active: false, x: 0, y: 0, tx: 0, ty: 0, raf: 0 };
+  function pvPlace(first) {
+    var w = previewEl.offsetWidth || 420, h = previewEl.offsetHeight || 262;
+    var x = pv.tx + 34, y = pv.ty - h * 0.55;
+    if (x + w > window.innerWidth - 16) x = pv.tx - w - 34;
+    x = Math.max(12, Math.min(x, window.innerWidth - w - 12));
+    y = Math.max(76, Math.min(y, window.innerHeight - h - 12));
+    if (first) { pv.x = x; pv.y = y; } else { pv.x += (x - pv.x) * 0.16; pv.y += (y - pv.y) * 0.16; }
+    previewEl.style.transform = 'translate3d(' + Math.round(pv.x) + 'px,' + Math.round(pv.y) + 'px,0) rotate(-2.2deg)';
+  }
+  function pvLoop() {
+    if (!pv.active) return;
+    pvPlace(false);
+    pv.raf = requestAnimationFrame(pvLoop);
+  }
+  function showPreview(name) {
+    if (!finePointer || !previewEl) return;
+    var m = MEDIA[name];
+    previewEl.innerHTML = m && m.preview ? m.preview : '';
+    if (!previewEl.innerHTML) {
+      var r = repos.filter(function (x) { return x.name === name; })[0] || {};
+      previewEl.innerHTML = '<div class="pv-stat"><b>' + esc(name.slice(0, 10)) + '</b><span>' + esc(r.desc || '') + '</span></div>';
+    }
+    previewEl.style.display = 'block';
+    previewEl.classList.toggle('pv-portrait', !!(m && m.portrait));
+    previewEl.classList.add('on');
+    pv.active = true;
+    pvPlace(true);
+    cancelAnimationFrame(pv.raf);
+    if (!reduceMotion) pv.raf = requestAnimationFrame(pvLoop);
+  }
+  function hidePreview() {
+    pv.active = false;
+    cancelAnimationFrame(pv.raf);
+    previewEl.classList.remove('on');
+    previewEl.style.display = 'none';
+  }
+  listEl.addEventListener('mouseover', function (e) {
+    if (!finePointer) return;
+    var row = e.target.closest('.work-row');
+    if (!row) return;
+    if (row.contains(e.relatedTarget)) return;
+    showPreview(row.closest('.work').getAttribute('data-name'));
+  });
+  listEl.addEventListener('mouseout', function (e) {
+    var row = e.target.closest('.work-row');
+    if (!row) return;
+    if (row.contains(e.relatedTarget)) return;
+    hidePreview();
+  });
+  listEl.addEventListener('mousemove', function (e) {
+    if (!pv.active) return;
+    pv.tx = e.clientX; pv.ty = e.clientY;
+    if (reduceMotion) pvPlace(true);
+  });
+  window.addEventListener('scroll', function () { if (pv.active) hidePreview(); }, { passive: true });
+
+  // ===== 首次渲染 =====
+  render();
+  if (location.hash.length > 1) {
+    var initial = decodeURIComponent(location.hash.slice(1));
+    if (repos.some(function (r) { return r.name === initial; })) setOpen(initial, true, true);
+  }
+
+  // ===== 打开页面时取一次最新列表 =====
+  // 优先走站点的 /api/repos（Cloudflare Pages Function，边缘缓存 10 分钟，可配 GitHub Token）；
+  // 没有这个接口的环境再直接问 GitHub；都失败就继续用页面里的快照。
+  var API_URL = 'https://api.github.com/users/Bullobis/repos?per_page=100&sort=pushed';
+  function getJson(url) {
+    return fetch(url, { headers: { Accept: 'application/json' }, cache: 'no-store' }).then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    });
+  }
+  function useLive(data) {
+    if (!Array.isArray(data)) throw new Error('bad payload');
+    // 再过一遍过滤：私有、fork、排除名单一律不上页面
+    var fresh = data.filter(keep).map(fromApi);
+    if (!fresh.length) throw new Error('empty');
+    repos = fresh;
+    isLive = true;
+    syncNote.textContent = '页面打开时已从 GitHub 取到最新列表（' + today() + '）；取不到时显示 ' + SNAPSHOT_DATE + ' 的快照。';
+    render();
+  }
+  function fallback() {
+    isLive = false;
+    syncNote.textContent = '当前显示 ' + SNAPSHOT_DATE + ' 的快照。页面打开时会先问站点的 /api/repos（有 10 分钟缓存），再试 GitHub 接口，取不到就用快照。';
+  }
+  if (window.fetch) {
+    getJson('/api/repos')
+      .then(useLive)
+      .catch(function () { return getJson(API_URL).then(useLive); })
+      .catch(fallback);
+  }
+})();
+</script>
+</body>
+</html>
