@@ -1,5 +1,48 @@
 [
   {
+    "name": "kevrai-omni",
+    "desc": "一键本地 AI 工作站：模型市场（多源测速+断点续传）、llama.cpp+MNN 双引擎、多芯片检测（NVIDIA/AMD ROCm/华为昇腾）、LLM/TTS/图像/视频/3D/超分、Agent 助手；Electron + 原生 JS + Python sidecar，数据默认本地 / One-stop local AI workstation",
+    "note": "Electron 外壳加一个本地 Python（FastAPI）sidecar，模型目录、下载、引擎调度和推理都归 sidecar 管，数据默认落在本机。README 当前标的版本是 v4.19.4，Release 里有 Linux（deb / AppImage）、macOS（arm64 / x64）和 Windows 安装包。许可不是标准开源许可，是 Kevrai Omni Community License v2.5。",
+    "lang": "Python",
+    "stars": 19,
+    "forks": 3,
+    "issues": 16,
+    "sizeKb": 89906,
+    "created": "2026-08-09",
+    "pushed": "2026-12-31",
+    "pushedAt": "2026-12-31T10:32:45Z",
+    "license": "NOASSERTION",
+    "licenseText": "Kevrai Omni Community License v2.5",
+    "topics": [
+      "3d-generation",
+      "ai-agent",
+      "electron",
+      "llama-cpp",
+      "llm",
+      "local-ai",
+      "mnn",
+      "model-manager",
+      "offline-first",
+      "text-to-image",
+      "text-to-video",
+      "tts"
+    ],
+    "links": [
+      {
+        "label": "在 GitHub 打开",
+        "href": "https://github.com/Bullobis/kevrai-omni"
+      },
+      {
+        "label": "官网 kevrai.dpdns.org",
+        "href": "https://kevrai.dpdns.org/"
+      },
+      {
+        "label": "v4.19.4 安装包",
+        "href": "https://github.com/Bullobis/kevrai-omni/releases/tag/v4.19.4"
+      }
+    ]
+  },
+  {
     "name": "deepseek-local",
     "desc": "DeepSeek(local)：单文件网页复刻 + Android 本地大模型推理 APK（llama-server / GGUF / aishell3 离线 TTS / 知识库）",
     "note": "前端就是一个约 900 KB 的 index.html，没有用任何框架；APK 里带着交叉编译的 arm64 llama-server，GGUF 模型在手机上离线推理，对话不出手机。离线中文语音用 sherpa-onnx + aishell3 VITS，174 个音色。README 写明了：这是非官方个人学习作品，和 DeepSeek 官方无关。当前 APK 是 DeepSeek-local-3.27.apk（arm64-v8a，Android 9+，约 58 MB）。",
@@ -33,49 +76,6 @@
       {
         "label": "下载 APK（Releases）",
         "href": "https://github.com/Bullobis/deepseek-local/releases/latest"
-      }
-    ]
-  },
-  {
-    "name": "kevrai-omni",
-    "desc": "一键本地 AI 工作站：模型市场（多源测速+断点续传）、llama.cpp+MNN 双引擎、多芯片检测（NVIDIA/AMD ROCm/华为昇腾）、LLM/TTS/图像/视频/3D/超分、Agent 助手；Electron + 原生 JS + Python sidecar，数据默认本地 / One-stop local AI workstation",
-    "note": "Electron 外壳加一个本地 Python（FastAPI）sidecar，模型目录、下载、引擎调度和推理都归 sidecar 管，数据默认落在本机。README 当前标的版本是 v4.19.4，Release 里有 Linux（deb / AppImage）、macOS（arm64 / x64）和 Windows 安装包。许可不是标准开源许可，是 Kevrai Omni Community License v2.5。",
-    "lang": "Python",
-    "stars": 19,
-    "forks": 3,
-    "issues": 16,
-    "sizeKb": 88811,
-    "created": "2026-08-09",
-    "pushed": "2026-12-27",
-    "pushedAt": "2026-12-27T04:57:07Z",
-    "license": "NOASSERTION",
-    "licenseText": "Kevrai Omni Community License v2.5",
-    "topics": [
-      "3d-generation",
-      "ai-agent",
-      "electron",
-      "llama-cpp",
-      "llm",
-      "local-ai",
-      "mnn",
-      "model-manager",
-      "offline-first",
-      "text-to-image",
-      "text-to-video",
-      "tts"
-    ],
-    "links": [
-      {
-        "label": "在 GitHub 打开",
-        "href": "https://github.com/Bullobis/kevrai-omni"
-      },
-      {
-        "label": "官网 kevrai.dpdns.org",
-        "href": "https://kevrai.dpdns.org/"
-      },
-      {
-        "label": "v4.19.4 安装包",
-        "href": "https://github.com/Bullobis/kevrai-omni/releases/tag/v4.19.4"
       }
     ]
   },
