@@ -7,10 +7,10 @@
     "stars": 19,
     "forks": 3,
     "issues": 16,
-    "sizeKb": 89906,
+    "sizeKb": 90067,
     "created": "2026-08-09",
-    "pushed": "2026-12-31",
-    "pushedAt": "2026-12-31T10:32:45Z",
+    "pushed": "2027-01-01",
+    "pushedAt": "2027-01-01T10:42:49Z",
     "license": "NOASSERTION",
     "licenseText": "Kevrai Omni Community License v2.5",
     "topics": [
@@ -43,6 +43,28 @@
     ]
   },
   {
+    "name": "LocalDream-Adapt",
+    "desc": "LocalDream 3.0.0-alpha.10 适配分支：DreamLite、xororz/sdxl-qnn 与 xororz/sd-qnn 模型目录、模型搜索与懒加载、HF 访问令牌（非官方，CC BY-NC 4.0）",
+    "note": "",
+    "lang": "Kotlin",
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "sizeKb": 12923,
+    "created": "2026-12-31",
+    "pushed": "2026-12-31",
+    "pushedAt": "2026-12-31T13:04:55Z",
+    "license": "NOASSERTION",
+    "licenseText": "未声明",
+    "topics": [],
+    "links": [
+      {
+        "label": "在 GitHub 打开",
+        "href": "https://github.com/Bullobis/LocalDream-Adapt"
+      }
+    ]
+  },
+  {
     "name": "deepseek-local",
     "desc": "DeepSeek(local)：单文件网页复刻 + Android 本地大模型推理 APK（llama-server / GGUF / aishell3 离线 TTS / 知识库）",
     "note": "前端就是一个约 900 KB 的 index.html，没有用任何框架；APK 里带着交叉编译的 arm64 llama-server，GGUF 模型在手机上离线推理，对话不出手机。离线中文语音用 sherpa-onnx + aishell3 VITS，174 个音色。README 写明了：这是非官方个人学习作品，和 DeepSeek 官方无关。当前 APK 是 DeepSeek-local-3.27.apk（arm64-v8a，Android 9+，约 58 MB）。",
@@ -50,10 +72,10 @@
     "stars": 0,
     "forks": 0,
     "issues": 0,
-    "sizeKb": 5236,
+    "sizeKb": 6046,
     "created": "2026-12-19",
-    "pushed": "2026-12-27",
-    "pushedAt": "2026-12-27T14:35:42Z",
+    "pushed": "2026-12-31",
+    "pushedAt": "2026-12-31T11:41:06Z",
     "license": "MIT",
     "licenseText": "MIT",
     "topics": [
